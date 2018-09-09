@@ -1,1 +1,1 @@
-* Hiện tại việc checkout không có tham số `datetime-delevery`, đang sử dụng thời gian mặc định, việc show message thông báo cũng sử dụng constant: `SUBMIT_ORDER_OK, SUBMIT_ORDER_KO` (frontend) (Hàm `submit` on `OrderController` (backend))
+* Hiện tại việc checkout không có tham số `datetime-delevery`, đang sử dụng thời gian mặc định, việc show message thông báo cũng sử dụng constant: `SUBMIT_ORDER_OK, SUBMIT_ORDER_KO` (frontend), sử dụng submit `submit` on `OrderController` (backend)
